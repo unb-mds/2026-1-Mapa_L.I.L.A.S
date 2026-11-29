@@ -1,12 +1,7 @@
 {
-  "generated_at": "2026-11-22T10:28:14Z",
+  "generated_at": "2026-11-29T11:11:20Z",
   "repository": "unb-mds/2026-1-Mapa_L.I.L.A.S",
   "issues_per_week": [
-    {
-      "week": "2026-W36",
-      "opened": 0,
-      "closed": 0
-    },
     {
       "week": "2026-W37",
       "opened": 0,
@@ -61,6 +56,11 @@
       "week": "2026-W47",
       "opened": 0,
       "closed": 0
+    },
+    {
+      "week": "2026-W48",
+      "opened": 0,
+      "closed": 0
     }
   ],
   "commit_message_histogram": [
@@ -70,7 +70,7 @@
     },
     {
       "range": "21-50",
-      "count": 65
+      "count": 67
     },
     {
       "range": "51-100",
@@ -86,10 +86,6 @@
     }
   ],
   "coauthors_per_week": [
-    {
-      "week": "2026-W36",
-      "count": 0
-    },
     {
       "week": "2026-W37",
       "count": 0
@@ -133,6 +129,10 @@
     {
       "week": "2026-W47",
       "count": 0
+    },
+    {
+      "week": "2026-W48",
+      "count": 0
     }
   ],
   "commit_heatmap": [
@@ -144,7 +144,7 @@
     {
       "day": 1,
       "hour": 8,
-      "count": 4
+      "count": 3
     },
     {
       "day": 1,
@@ -162,9 +162,14 @@
       "count": 1
     },
     {
+      "day": 1,
+      "hour": 13,
+      "count": 1
+    },
+    {
       "day": 2,
       "hour": 7,
-      "count": 3
+      "count": 2
     },
     {
       "day": 2,
@@ -180,6 +185,11 @@
       "day": 2,
       "hour": 10,
       "count": 3
+    },
+    {
+      "day": 2,
+      "hour": 12,
+      "count": 1
     },
     {
       "day": 3,
@@ -204,12 +214,12 @@
     {
       "day": 3,
       "hour": 11,
-      "count": 1
+      "count": 2
     },
     {
       "day": 4,
       "hour": 7,
-      "count": 4
+      "count": 3
     },
     {
       "day": 4,
@@ -227,6 +237,11 @@
       "count": 3
     },
     {
+      "day": 4,
+      "hour": 11,
+      "count": 1
+    },
+    {
       "day": 5,
       "hour": 7,
       "count": 4
@@ -247,9 +262,14 @@
       "count": 1
     },
     {
+      "day": 5,
+      "hour": 11,
+      "count": 1
+    },
+    {
       "day": 6,
       "hour": 7,
-      "count": 4
+      "count": 3
     },
     {
       "day": 6,
@@ -264,14 +284,14 @@
     {
       "day": 6,
       "hour": 10,
-      "count": 1
+      "count": 2
     }
   ],
   "top_committers": [
     {
       "username": "github-actions[bot]",
       "name": "github-actions[bot]",
-      "commits": 65
+      "commits": 67
     }
   ],
   "top_pr_authors": [],
