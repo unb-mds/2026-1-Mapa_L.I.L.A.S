@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-16T14:03:39Z",
+  "generated_at": "2026-12-17T09:16:06Z",
   "runs": [
+    {
+      "mode": "incremental",
+      "started_at": "2026-12-17T08:58:35Z",
+      "finished_at": "2026-12-17T09:16:06Z",
+      "duration_seconds": 1051,
+      "camara_count": 150,
+      "senado_count": 21,
+      "total_count": 171,
+      "errors": [],
+      "status": "success"
+    },
     {
       "mode": "incremental",
       "started_at": "2026-12-16T13:47:06Z",
@@ -977,17 +988,6 @@
       "camara_count": 20,
       "senado_count": 0,
       "total_count": 20,
-      "errors": [],
-      "status": "success"
-    },
-    {
-      "mode": "incremental",
-      "started_at": "2026-08-05T05:34:30Z",
-      "finished_at": "2026-08-05T05:39:54Z",
-      "duration_seconds": 324,
-      "camara_count": 30,
-      "senado_count": 2,
-      "total_count": 32,
       "errors": [],
       "status": "success"
     }
